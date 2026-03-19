@@ -1,13 +1,8 @@
-/* ═══════════════════════════════════════════════════════════
-   styles.css  –  Escritura Rápida
-   ═══════════════════════════════════════════════════════════ */
 
-/* ─── Root / Background ─────────────────────────────────── */
 .root-pane {
     -fx-background-color: #1a1a2e;
 }
 
-/* ─── Typography ─────────────────────────────────────────── */
 .title-label {
     -fx-text-fill: #e94560;
     -fx-font-size: 36px;
@@ -43,7 +38,7 @@
     -fx-border-width: 2;
 }
 
-/* ─── Word Box ───────────────────────────────────────────── */
+
 .word-box {
     -fx-background-color: #16213e;
     -fx-background-radius: 12;
@@ -66,7 +61,6 @@
     -fx-text-alignment: center;
 }
 
-/* ─── Input field ────────────────────────────────────────── */
 .input-field {
     -fx-background-color: #16213e;
     -fx-text-fill: #ffffff;
@@ -84,7 +78,7 @@
     -fx-effect: dropshadow(gaussian, #e94560, 8, 0.3, 0, 0);
 }
 
-/* ─── Buttons ────────────────────────────────────────────── */
+
 .btn-primary {
     -fx-background-color: #e94560;
     -fx-text-fill: #ffffff;
@@ -121,7 +115,6 @@
     -fx-text-fill: #ffffff;
 }
 
-/* ─── Progress Bar ───────────────────────────────────────── */
 .progress-normal > .bar {
     -fx-background-color: #e94560;
     -fx-background-radius: 6;
@@ -140,7 +133,6 @@
     -fx-background-radius: 6;
 }
 
-/* ─── Feedback ───────────────────────────────────────────── */
 .feedback-label {
     -fx-font-size: 15px;
     -fx-font-weight: bold;
@@ -156,7 +148,6 @@
     -fx-text-fill: #ff6666;
 }
 
-/* ─── Info Box (menu) ────────────────────────────────────── */
 .info-box {
     -fx-background-color: #16213e;
     -fx-background-radius: 10;
@@ -171,7 +162,6 @@
     -fx-font-size: 13px;
 }
 
-/* ─── Summary ────────────────────────────────────────────── */
 .summary-message {
     -fx-font-size: 20px;
     -fx-font-weight: bold;

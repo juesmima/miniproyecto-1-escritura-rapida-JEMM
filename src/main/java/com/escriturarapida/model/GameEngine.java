@@ -8,7 +8,7 @@ import javafx.util.Duration;
  * Core game engine for "Escritura Rapida".
  * Manages game flow, timer, word selection, and answer validation.
  *
- * @author Student
+ * @author JUAN ESTEBAN MINA
  * @version 1.0
  */
 public class GameEngine {

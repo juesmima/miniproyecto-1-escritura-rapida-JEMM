@@ -9,12 +9,9 @@
     <groupId>com.escriturarapida</groupId>
     <artifactId>EscrituraRapida</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <packaging>pom</packaging>
+    <packaging>jar</packaging>
 
-    <name>Escritura Rápida</name>
-    <modules>
-        <module>docs</module>
-    </modules>
+    <name>Escritura Rapida</name>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -38,7 +35,6 @@
 
     <build>
         <plugins>
-            <!-- JavaFX Maven Plugin to run with: mvn javafx:run -->
             <plugin>
                 <groupId>org.openjfx</groupId>
                 <artifactId>javafx-maven-plugin</artifactId>
@@ -47,8 +43,6 @@
                     <mainClass>com.escriturarapida/com.escriturarapida.App</mainClass>
                 </configuration>
             </plugin>
-
-            <!-- Compiler plugin -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
@@ -58,15 +52,12 @@
                     <target>17</target>
                 </configuration>
             </plugin>
-
-            <!-- Javadoc plugin: run with mvn javadoc:javadoc -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-javadoc-plugin</artifactId>
                 <version>3.6.0</version>
                 <configuration>
                     <show>private</show>
-                    <nohelp>true</nohelp>
                     <charset>UTF-8</charset>
                     <encoding>UTF-8</encoding>
                     <docencoding>UTF-8</docencoding>

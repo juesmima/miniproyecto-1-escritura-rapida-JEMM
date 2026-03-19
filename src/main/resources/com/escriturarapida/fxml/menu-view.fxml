@@ -15,17 +15,17 @@
       <Insets bottom="50.0" left="80.0" right="80.0" top="50.0" />
    </padding>
 
-   <!-- Title -->
+
    <Label styleClass="title-label" text="⌨ Escritura Rápida" />
 
-   <!-- Subtitle -->
+
    <Label styleClass="subtitle-label"
           text="¡Escribe las palabras antes de que se acabe el tiempo!" />
 
-   <!-- Spacer -->
+
    <Label text="" />
 
-   <!-- Instructions -->
+
    <VBox alignment="CENTER" spacing="6.0" styleClass="info-box">
       <Label styleClass="info-text" text="📋 Instrucciones:" />
       <Label styleClass="info-text" text="• Se mostrará una palabra o frase en pantalla." />
@@ -34,10 +34,10 @@
       <Label styleClass="info-text" text="• ¡Llega al nivel 45 para ganar!" />
    </VBox>
 
-   <!-- Spacer -->
+
    <Label text="" />
 
-   <!-- Buttons -->
+
    <Button mnemonicParsing="false" onAction="#onPlayButtonClick"
            styleClass="btn-primary" text="▶  JUGAR" />
 
