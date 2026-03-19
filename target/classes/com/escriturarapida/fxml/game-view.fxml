@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane prefHeight="520.0" prefWidth="700.0"
+           styleClass="root-pane"
+           xmlns="http://javafx.com/javafx/17"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.escriturarapida.controller.GameController">
+
+   <!-- ══════════════════════════════════════════════ GAME PANEL -->
+   <VBox fx:id="vboxGame" alignment="CENTER" spacing="18.0">
+      <padding>
+         <Insets bottom="30.0" left="60.0" right="60.0" top="30.0" />
+      </padding>
+
+      <!-- Header row: Level + Time -->
+      <HBox alignment="CENTER" spacing="40.0">
+         <Label fx:id="lblLevel" styleClass="level-label" text="Nivel 1" />
+         <Label fx:id="lblTime" styleClass="time-label" text="20s" />
+      </HBox>
+
+      <!-- Time progress bar -->
+      <ProgressBar fx:id="progressBarTime" maxWidth="Infinity"
+                   prefHeight="18.0" progress="1.0"
+                   styleClass="progress-normal" />
+
+      <!-- Word to type -->
+      <VBox alignment="CENTER" spacing="8.0" styleClass="word-box">
+         <Label styleClass="word-hint" text="Escribe esta palabra o frase:" />
+         <Label fx:id="lblWord" styleClass="word-label" text="..." wrapText="true" />
+      </VBox>
+
+      <!-- Input field -->
+      <TextField fx:id="txtInput"
+                 onKeyPressed="#onInputKeyPressed"
+                 promptText="Escribe aquí tu respuesta..."
+                 styleClass="input-field" />
+
+      <!-- Validate button -->
+      <Button fx:id="btnValidate"
+              mnemonicParsing="false"
+              onAction="#onValidateButtonClick"
+              styleClass="btn-primary"
+              text="✔  VALIDAR  (Enter)" />
+
+      <!-- Feedback label -->
+      <Label fx:id="lblFeedback" styleClass="feedback-label"
+             text="" wrapText="true" />
+
+   </VBox>
+
+   <!-- ══════════════════════════════════════════════ SUMMARY PANEL -->
+   <VBox fx:id="vboxSummary" alignment="CENTER" spacing="22.0" visible="false">
+      <padding>
+         <Insets bottom="40.0" left="80.0" right="80.0" top="40.0" />
+      </padding>
+
+      <Label styleClass="title-label" text="🏁 Fin del Juego" />
+
+      <Label fx:id="lblSummaryMessage" styleClass="summary-message"
+             text="" wrapText="true" />
+
+      <Label fx:id="lblSummaryLevels" styleClass="summary-stat"
+             text="Niveles completados: 0 / 45" />
+
+      <!-- Action buttons -->
+      <HBox alignment="CENTER" spacing="20.0">
+         <Button mnemonicParsing="false"
+                 onAction="#onRestartButtonClick"
+                 styleClass="btn-primary"
+                 text="🔄  VOLVER A JUGAR" />
+         <Button mnemonicParsing="false"
+                 onAction="#onMenuButtonClick"
+                 styleClass="btn-secondary"
+                 text="🏠  MENÚ PRINCIPAL" />
+      </HBox>
+
+   </VBox>
+
+</StackPane>

@@ -1,0 +1,193 @@
+/* ═══════════════════════════════════════════════════════════
+   styles.css  –  Escritura Rápida
+   ═══════════════════════════════════════════════════════════ */
+
+/* ─── Root / Background ─────────────────────────────────── */
+.root-pane {
+    -fx-background-color: #1a1a2e;
+}
+
+/* ─── Typography ─────────────────────────────────────────── */
+.title-label {
+    -fx-text-fill: #e94560;
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, #e94560, 12, 0.4, 0, 0);
+}
+
+.subtitle-label {
+    -fx-text-fill: #a8a8b3;
+    -fx-font-size: 14px;
+    -fx-font-style: italic;
+}
+
+.level-label {
+    -fx-text-fill: #0f3460;
+    -fx-background-color: #e94560;
+    -fx-padding: 6 18 6 18;
+    -fx-background-radius: 20;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.time-label {
+    -fx-text-fill: #1a1a2e;
+    -fx-background-color: #16213e;
+    -fx-text-fill: #e2e2e2;
+    -fx-padding: 6 18 6 18;
+    -fx-background-radius: 20;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-border-color: #e94560;
+    -fx-border-radius: 20;
+    -fx-border-width: 2;
+}
+
+/* ─── Word Box ───────────────────────────────────────────── */
+.word-box {
+    -fx-background-color: #16213e;
+    -fx-background-radius: 12;
+    -fx-padding: 22 30 22 30;
+    -fx-border-color: #0f3460;
+    -fx-border-width: 2;
+    -fx-border-radius: 12;
+}
+
+.word-hint {
+    -fx-text-fill: #a8a8b3;
+    -fx-font-size: 12px;
+}
+
+.word-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+/* ─── Input field ────────────────────────────────────────── */
+.input-field {
+    -fx-background-color: #16213e;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #555577;
+    -fx-border-color: #0f3460;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-font-size: 16px;
+    -fx-padding: 10 14 10 14;
+}
+
+.input-field:focused {
+    -fx-border-color: #e94560;
+    -fx-effect: dropshadow(gaussian, #e94560, 8, 0.3, 0, 0);
+}
+
+/* ─── Buttons ────────────────────────────────────────────── */
+.btn-primary {
+    -fx-background-color: #e94560;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 12 28 12 28;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #c73652;
+    -fx-effect: dropshadow(gaussian, #e94560, 10, 0.4, 0, 0);
+}
+
+.btn-primary:pressed {
+    -fx-background-color: #a02840;
+}
+
+.btn-secondary {
+    -fx-background-color: transparent;
+    -fx-text-fill: #a8a8b3;
+    -fx-font-size: 14px;
+    -fx-padding: 12 28 12 28;
+    -fx-background-radius: 8;
+    -fx-border-color: #444466;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-border-color: #a8a8b3;
+    -fx-text-fill: #ffffff;
+}
+
+/* ─── Progress Bar ───────────────────────────────────────── */
+.progress-normal > .bar {
+    -fx-background-color: #e94560;
+    -fx-background-radius: 6;
+}
+.progress-normal > .track {
+    -fx-background-color: #0f3460;
+    -fx-background-radius: 6;
+}
+
+.progress-low > .bar {
+    -fx-background-color: #ff4444;
+    -fx-background-radius: 6;
+}
+.progress-low > .track {
+    -fx-background-color: #0f3460;
+    -fx-background-radius: 6;
+}
+
+/* ─── Feedback ───────────────────────────────────────────── */
+.feedback-label {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+.feedback-correct {
+    -fx-text-fill: #44dd88;
+}
+
+.feedback-error {
+    -fx-text-fill: #ff6666;
+}
+
+/* ─── Info Box (menu) ────────────────────────────────────── */
+.info-box {
+    -fx-background-color: #16213e;
+    -fx-background-radius: 10;
+    -fx-padding: 16 24 16 24;
+    -fx-border-color: #0f3460;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+}
+
+.info-text {
+    -fx-text-fill: #c0c0d0;
+    -fx-font-size: 13px;
+}
+
+/* ─── Summary ────────────────────────────────────────────── */
+.summary-message {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+.summary-win {
+    -fx-text-fill: #44dd88;
+}
+
+.summary-lose {
+    -fx-text-fill: #ff9944;
+}
+
+.summary-stat {
+    -fx-text-fill: #e2e2e2;
+    -fx-font-size: 16px;
+}

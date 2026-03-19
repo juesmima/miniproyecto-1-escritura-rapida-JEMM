@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" prefHeight="520.0" prefWidth="700.0" spacing="20.0"
+      styleClass="root-pane"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.escriturarapida.controller.MenuController">
+
+   <padding>
+      <Insets bottom="50.0" left="80.0" right="80.0" top="50.0" />
+   </padding>
+
+   <!-- Title -->
+   <Label styleClass="title-label" text="⌨ Escritura Rápida" />
+
+   <!-- Subtitle -->
+   <Label styleClass="subtitle-label"
+          text="¡Escribe las palabras antes de que se acabe el tiempo!" />
+
+   <!-- Spacer -->
+   <Label text="" />
+
+   <!-- Instructions -->
+   <VBox alignment="CENTER" spacing="6.0" styleClass="info-box">
+      <Label styleClass="info-text" text="📋 Instrucciones:" />
+      <Label styleClass="info-text" text="• Se mostrará una palabra o frase en pantalla." />
+      <Label styleClass="info-text" text="• Escríbela exactamente (mayúsculas, tildes, puntuación)." />
+      <Label styleClass="info-text" text="• Tienes 20 segundos por nivel (baja cada 5 niveles)." />
+      <Label styleClass="info-text" text="• ¡Llega al nivel 45 para ganar!" />
+   </VBox>
+
+   <!-- Spacer -->
+   <Label text="" />
+
+   <!-- Buttons -->
+   <Button mnemonicParsing="false" onAction="#onPlayButtonClick"
+           styleClass="btn-primary" text="▶  JUGAR" />
+
+   <Button mnemonicParsing="false" onAction="#onExitButtonClick"
+           styleClass="btn-secondary" text="✖  SALIR" />
+
+</VBox>
